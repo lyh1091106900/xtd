@@ -1,0 +1,9 @@
+{
+  "db_global": {
+    "host": "prod_host",
+    "port": 5432,
+    "user": "prod_user",
+    "password": "prod_password",
+    "dbname": "billing_prod"
+  }
+}
