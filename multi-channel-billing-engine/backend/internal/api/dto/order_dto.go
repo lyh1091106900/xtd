@@ -7,7 +7,7 @@ type CreateOrderRequest struct {
 	MetricType string  `json:"metric_type" binding:"required"` // e.g. payment_wechat, payment_alipay
 	BaseAmount float64 `json:"base_amount" binding:"required,gt=0"`
 	Region     string  `json:"region"`
-	UserLevel  string  `json:"user_level"`
+	UserLevel  int     `json:"user_level"`
 }
 
 // OrderResponse returns the calculated order details

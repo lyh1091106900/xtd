@@ -14,7 +14,7 @@ type UsageRecord struct {
 	UserID          string    `gorm:"size:100;index" json:"user_id"`
 	MetricType      string    `gorm:"not null;size:50;index" json:"metric_type"`
 	Region          string    `gorm:"size:50" json:"region"`     // Runtime dimension
-	UserLevel       string    `gorm:"size:50" json:"user_level"` // Runtime dimension
+	UserLevel       int       `json:"user_level"`                // Runtime dimension
 	BaseAmount      float64   `gorm:"not null;type:decimal(15,4);column:amount" json:"base_amount"`
 	FeeAmount       float64   `gorm:"type:decimal(15,4)" json:"fee_amount"`
 	DiscountAmount  float64   `gorm:"type:decimal(15,4)" json:"discount_amount"`
